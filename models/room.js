@@ -36,4 +36,4 @@ const roomSchema = new mongoose.Schema({
   createdAt: { type: Date, default: Date.now },
 });
 
-module.exports = mongoose.model("Room", roomSchema);
+module.exports = mongoose.models.Room || mongoose.model("Room", roomSchema);
